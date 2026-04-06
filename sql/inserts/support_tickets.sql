@@ -1,0 +1,22 @@
+-- Support Tickets
+INSERT OR IGNORE INTO support_tickets (ticket_id, user_id, order_id, subject, description, priority, status, created_at, resolved_at) VALUES
+(1, 2, 2, 'Late Delivery', 'My order arrived 30 minutes late.', 'HIGH', 'RESOLVED', '2026-03-01 13:45:00', '2026-03-01 14:15:00'),
+(2, 4, 3, 'Wrong Item Delivered', 'I received the wrong dish in my order.', 'URGENT', 'RESOLVED', '2026-03-02 18:45:00', '2026-03-02 19:20:00'),
+(3, 7, 7, 'Food Quality Issue', 'The food was cold and soggy upon delivery.', 'HIGH', 'IN_PROGRESS', '2026-03-05 13:15:00', NULL),
+(4, 10, 12, 'Payment Issue', 'Payment failed but money deducted from wallet.', 'URGENT', 'OPEN', '2026-03-08 12:50:00', NULL),
+(5, 15, 20, 'Missing Item', 'One of the items in my order was missing.', 'MEDIUM', 'RESOLVED', '2026-03-14 13:50:00', '2026-03-14 14:20:00'),
+(6, 18, 30, 'Late Delivery', 'The delivery was delayed by 25 minutes.', 'HIGH', 'RESOLVED', '2026-03-19 13:40:00', '2026-03-19 14:10:00'),
+(7, 20, 32, 'Order Cancelled', 'I want a refund for my cancelled order.', 'URGENT', 'IN_PROGRESS', '2026-03-20 12:50:00', NULL),
+(8, 5, 8, 'Incorrect Billing', 'Charged more than the order total.', 'MEDIUM', 'RESOLVED', '2026-03-06 14:35:00', '2026-03-06 15:00:00'),
+(9, 12, 14, 'Food Spillage', 'The packaging was not sealed properly and food spilled.', 'HIGH', 'RESOLVED', '2026-03-10 14:30:00', '2026-03-10 15:00:00'),
+(10, 25, 49, 'Late Refund', 'Refund for cancelled order not processed yet.', 'URGENT', 'IN_PROGRESS', '2026-03-28 14:50:00', NULL),
+(11, 3, 2, 'Payment Verification', 'Payment status shows pending but deducted from bank.', 'HIGH', 'RESOLVED', '2026-03-01 13:45:00', '2026-03-01 14:10:00'),
+(12, 6, 6, 'Wrong Address', 'The delivery was sent to the wrong address.', 'HIGH', 'RESOLVED', '2026-03-04 20:40:00', '2026-03-04 21:10:00'),
+(13, 8, 9, 'Order Damaged', 'Packaging was torn and food spilled.', 'MEDIUM', 'RESOLVED', '2026-03-06 13:20:00', '2026-03-06 13:50:00'),
+(14, 9, 11, 'Missing Condiments', 'No sauces or condiments were included.', 'LOW', 'RESOLVED', '2026-03-08 12:55:00', '2026-03-08 13:15:00'),
+(15, 13, 22, 'Late Delivery', 'Order took longer than estimated time.', 'HIGH', 'IN_PROGRESS', '2026-03-15 12:55:00', NULL),
+(16, 16, 27, 'Payment Issue', 'Double charged for same order.', 'URGENT', 'OPEN', '2026-03-17 18:50:00', NULL),
+(17, 17, 29, 'Food Quality', 'The pizza was undercooked.', 'MEDIUM', 'RESOLVED', '2026-03-18 14:30:00', '2026-03-18 15:00:00'),
+(18, 19, 31, 'Delivery Partner Rude', 'The rider was rude and careless.', 'HIGH', 'RESOLVED', '2026-03-19 15:20:00', '2026-03-19 15:50:00'),
+(19, 21, 35, 'Order Not Received', 'I never received my order.', 'URGENT', 'IN_PROGRESS', '2026-03-21 14:35:00', NULL),
+(20, 24, 44, 'Incorrect Order', 'One item was missing from the order.', 'HIGH', 'RESOLVED', '2026-03-26 13:45:00', '2026-03-26 14:15:00');
