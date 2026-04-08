@@ -33,7 +33,7 @@ def setup_database(
     # Check if the schema file exists
     schema_path = Path(schema_file_path)
     if not schema_path.exists():
-        raise FileNotFoundError("Schema file not found: '%s'", schema_file_path)
+        raise FileNotFoundError(f"Schema file not found: '{schema_file_path}'")
 
     # Connect to SQLite database
     logger.info("Connecting to SQLite database: '%s'", db_path)
@@ -51,7 +51,7 @@ def setup_database(
         logger.debug("Database schema executed successfully")
 
     except Exception as error:
-        raise Exception("Failed to execute schema: %s", error) from error
+        raise Exception(f"Failed to execute schema: {error}") from error
 
     # Insert data into tables
     logger.info("Inserting data into database '%s'", db_path)
@@ -59,7 +59,7 @@ def setup_database(
         # Check if the data file exists
         data_file_path: Path = Path(data_dir) / file_name
         if not data_file_path.exists():
-            raise FileNotFoundError("Data file not found: '%s'", data_file_path)
+            raise FileNotFoundError(f"Data file not found: '{data_file_path}'")
         logger.debug("Inserting data from '%s'", data_file_path.name)
 
         try:
@@ -69,11 +69,7 @@ def setup_database(
             cursor.executescript(data_sql)
 
         except Exception as error:
-            raise Exception(
-                "Failed to insert data into '%s' table: '%s'",
-                data_file_path.stem,
-                error,
-            ) from error
+            raise Exception(f"Failed to insert data into '{data_file_path.stem}' table: {error}") from error
 
     connection.commit()  # Commit all changes
     connection.close()  # Close connection
